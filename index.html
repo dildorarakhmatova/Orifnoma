@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orifnoma hikmatlari</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday learning, tender and calm: few soft hues, air, fine detail
+   IDEA a pastel Bukhara dawn over Revgar: the moon-faced "Mohitobon", a mausoleum dome, a garden
+   PICTURE layered SVG scene (moon, dome, garden, falling petals), then a mosaic of all 70 sayings by theme
+   COLOUR lavender milk ground, plum ink, rose / mint / peach / sky / butter fields, plum-rose accent
+   TYPE Cormorant Garamond for titles, Nunito for text
+   LAYOUT title + figures across the top, scene full width beneath; phone: title, scene, figures */
+:root{color-scheme:light dark;--bg:light-dark(#f7f2fc,#1c1829);--ink:light-dark(#2d2440,#efe9f8);--mut:light-dark(#655a7a,#b9aecd);--card:light-dark(#ffffff,#272136);--line:light-dark(#e6dcf2,#3a3150);--acc:light-dark(#a3407a,#f3a9cc);--lav:light-dark(#e4d9f7,#372e4f);--rose:light-dark(#f9d9e6,#4a2c3e);--mint:light-dark(#d3f1e3,#213f36);--peach:light-dark(#ffe3d1,#4a3426);--sky:light-dark(#d6e8f8,#22374b);--butter:light-dark(#fff1c4,#433c25);--lilac:light-dark(#e9e3ef,#35303f);--s1:light-dark(#d9cdf3,#141026);--s2:light-dark(#ffe2d3,#3b2b52);--moon:light-dark(#fff6dc,#fff1c9);--h1:light-dark(#e8dcf5,#2b2444);--h2:light-dark(#d9eadf,#203530);--dome:light-dark(#b9d8ee,#5d7fa3);--domeS:light-dark(#9cc3e2,#47668a);--wall:light-dark(#fbe7d6,#7a6152);--wallS:light-dark(#efd2bc,#634d41);--tree:light-dark(#bfe6cf,#3f6b58);--treeS:light-dark(#a6d8bb,#335a49)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip;transition:background .5s,color .5s}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px)}h3{font-size:24px}
+p{margin:0 0 .8em}a{color:var(--acc)}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mut);max-width:62ch;font-size:17px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>try{const t=localStorage.getItem('orif-theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){document.documentElement.dataset.theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}</script>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px)}
+.brand{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:22px;white-space:nowrap;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:8px}
+.links{display:flex;gap:4px;margin-left:auto}
+.links a{flex:none;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;padding:10px 12px;border-radius:999px;transition:background .25s}
+.links a:hover,.links a:focus-visible{background:var(--lav)}
+.mode{display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:700;font-size:15px;color:var(--ink);background:var(--lav);border:1.5px solid var(--line);border-radius:999px;padding:6px 14px 6px 6px;min-height:44px;cursor:pointer;flex:none;transition:background .3s}
+.mode:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.mode .ic{width:32px;height:32px;border-radius:50%;background:var(--card);display:grid;place-items:center;transition:transform .6s cubic-bezier(.3,1.4,.5,1)}
+:root[data-theme=dark] .mode .ic{transform:rotate(-360deg)}
+.mode .sun{display:block}.mode .mn{display:none}
+:root[data-theme=dark] .mode .sun{display:none}:root[data-theme=dark] .mode .mn{display:block}
+@media(max-width:760px){.nav .wrap{flex-wrap:wrap;gap:0}.links{margin-left:0;width:100%;order:3}.mode{margin-left:auto}}
+</style>
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="#top"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11" fill="var(--butter)"/><circle cx="17" cy="10" r="9" fill="var(--bg)"/></svg>Orifnoma</a>
+  <button class="mode" id="mode" type="button" aria-label="Kunduzgi yoki tungi rejim"><span class="ic"><svg class="sun" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="4.5" fill="#f4c04e"/><g stroke="#f4c04e" stroke-width="1.8" stroke-linecap="round"><path d="M10 1.5v2M10 16.5v2M1.5 10h2M16.5 10h2M4 4l1.4 1.4M14.6 14.6L16 16M4 16l1.4-1.4M14.6 5.4L16 4"/></g></svg><svg class="mn" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M14 13.5A6.5 6.5 0 0 1 7.2 3a7 7 0 1 0 9.6 9.3 6.4 6.4 0 0 1-2.8 1.2z" fill="#fff1c9"/></svg></span><span id="modeT">Kunduzgi</span></button>
+  <div class="links scroll">
+    <a href="#hayot">Hayoti</a><a href="#asar">Asar</a><a href="#bolimlar">Bo‘limlar</a><a href="#falsafa">Falsafiy tasnif</a><a href="#hikmatlar">Hikmatlar</a><a href="#atamalar">Atamalar</a><a href="#manbalar">Manbalar</a>
+  </div>
+</div></nav>
+
+<style>
+.hero{padding-bottom:0;background:linear-gradient(var(--bg),var(--lav))}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:end}
+.hero h1{font-size:clamp(46px,7vw,84px);line-height:1}
+.hero .who{font-size:clamp(19px,2.2vw,23px);font-weight:700;color:var(--acc);margin:10px 0 12px}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.fg{background:var(--card);border-radius:20px;padding:14px 14px 12px;border:1px solid var(--line)}
+.fg b{display:block;font-family:"Cormorant Garamond",serif;font-size:clamp(36px,4vw,48px);line-height:1}
+.fg span{font-size:14px;color:var(--mut)}
+.fg:nth-child(1){background:var(--rose)}.fg:nth-child(2){background:var(--mint)}.fg:nth-child(3){background:var(--peach)}
+.scene{position:relative;height:clamp(240px,34vw,420px);margin-top:26px;margin-inline:calc(-1*max(5vw,16px))}
+.scene svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.glow{transform-origin:930px 120px;transform-box:view-box;animation:pulse 5s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:.9;transform:scale(1.08)}}
+.tw{animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+.pt{animation:fall linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes fall{0%{transform:translate(0,-40px) rotate(0)}50%{transform:translate(40px,210px) rotate(180deg)}100%{transform:translate(-10px,470px) rotate(360deg)}}
+.cloud{animation:drift 38s linear infinite}
+@keyframes drift{from{transform:translateX(-160px)}to{transform:translateX(1300px)}}
+.lamp{animation:sway 4s ease-in-out infinite;transform-origin:top;transform-box:fill-box}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@media(max-width:820px){.hgrid{grid-template-columns:1fr}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+  <div class="hgrid">
+    <div>
+      <h1>Orifnoma hikmatlari</h1>
+      <div class="who">Xoja Muhammad Orif Revgariy — “Mohitobon”</div>
+      <p class="lead">Xojagon tariqatining ikkinchi piri, Abduxoliq G‘ijduvoniyning shogirdi va xalifasi qoldirgan “Orifnoma” asaridagi 70 ta hikmat: mazmuni, tasavvufiy tushunchalari va falsafiy tasnifi bilan.</p>
+    </div>
+    <div class="figs">
+      <div class="fg"><b>70</b><span>hikmat</span></div>
+      <div class="fg"><b>30</b><span>Revgariyning o‘zidan</span></div>
+      <div class="fg"><b>40</b><span>mashoyixlardan naql</span></div>
+    </div>
+  </div>
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--s1)"/><stop offset="1" style="stop-color:var(--s2)"/></linearGradient>
+        <radialGradient id="mg"><stop offset=".45" style="stop-color:var(--moon);stop-opacity:.9"/><stop offset="1" style="stop-color:var(--moon);stop-opacity:0"/></radialGradient>
+        <ellipse id="petal" rx="6" ry="3.4"/>
+        <g id="tree"><rect x="-5" y="-10" width="10" height="50" rx="4" fill="var(--wallS)"/><circle r="44" cy="-40" fill="var(--tree)"/><path d="M0-84a44 44 0 0 1 0 88a30 44 0 0 0 0-88z" fill="var(--treeS)"/><circle r="10" cx="-16" cy="-58" fill="#fff" opacity=".35"/></g>
+      </defs>
+      <rect width="1200" height="420" fill="url(#sky)"/>
+      <g fill="#fff">
+        <circle class="tw" cx="110" cy="60" r="2.4"/><circle class="tw" cx="240" cy="110" r="1.8" style="animation-delay:.8s"/><circle class="tw" cx="380" cy="40" r="2.2" style="animation-delay:1.6s"/><circle class="tw" cx="520" cy="90" r="1.6" style="animation-delay:.4s"/><circle class="tw" cx="700" cy="50" r="2.4" style="animation-delay:2.1s"/><circle class="tw" cx="1080" cy="70" r="2" style="animation-delay:1.1s"/><circle class="tw" cx="1150" cy="160" r="1.6" style="animation-delay:2.6s"/><circle class="tw" cx="790" cy="150" r="1.6" style="animation-delay:1.9s"/>
+      </g>
+      <circle class="glow" cx="930" cy="120" r="140" fill="url(#mg)"/>
+      <circle cx="930" cy="120" r="62" fill="var(--moon)"/>
+      <circle cx="912" cy="104" r="9" fill="#f3e3b8" opacity=".6"/><circle cx="948" cy="138" r="6" fill="#f3e3b8" opacity=".5"/>
+      <g class="cloud" fill="#fff" opacity=".55"><ellipse cx="0" cy="150" rx="70" ry="18"/><ellipse cx="34" cy="138" rx="40" ry="18"/></g>
+      <g class="cloud" fill="#fff" opacity=".4" style="animation-delay:-20s"><ellipse cx="0" cy="70" rx="56" ry="14"/><ellipse cx="26" cy="60" rx="30" ry="14"/></g>
+      <path d="M0 330C160 280 300 300 430 290S760 270 900 295 1120 285 1200 300V420H0z" fill="var(--h1)"/>
+      <!-- mausoleum -->
+      <rect x="440" y="300" width="320" height="110" fill="var(--wall)"/>
+      <rect x="600" y="300" width="160" height="110" fill="var(--wallS)"/>
+      <path d="M468 300c0-26 20-40 37-40s37 14 37 40z" fill="var(--dome)"/><path d="M505 260c17 0 37 14 37 40h-37z" fill="var(--domeS)"/>
+      <path d="M658 300c0-26 20-40 37-40s37 14 37 40z" fill="var(--dome)"/><path d="M695 260c17 0 37 14 37 40h-37z" fill="var(--domeS)"/>
+      <rect x="555" y="214" width="90" height="30" fill="var(--wall)"/><rect x="600" y="214" width="45" height="30" fill="var(--wallS)"/>
+      <path d="M552 216C552 160 584 132 600 120C616 132 648 160 648 216z" fill="var(--dome)"/>
+      <path d="M600 120C616 132 648 160 648 216H600z" fill="var(--domeS)"/>
+      <path d="M566 200C568 166 586 146 596 136" stroke="#fff" stroke-width="3" fill="none" opacity=".55" stroke-linecap="round"/>
+      <line x1="600" y1="120" x2="600" y2="96" stroke="var(--wallS)" stroke-width="3"/><circle cx="600" cy="93" r="4" fill="var(--butter)"/>
+      <rect x="548" y="244" width="104" height="166" fill="var(--wall)"/><rect x="600" y="244" width="52" height="166" fill="var(--wallS)"/>
+      <rect x="556" y="252" width="88" height="8" fill="var(--sky)"/>
+      <path d="M570 410V330C570 300 590 286 600 278C610 286 630 300 630 330V410z" fill="var(--lav)"/>
+      <path d="M580 410V336C580 314 592 302 600 296C608 302 620 314 620 336V410z" fill="var(--domeS)" opacity=".55"/>
+      <g class="lamp"><line x1="600" y1="300" x2="600" y2="318" stroke="var(--wallS)" stroke-width="1.5"/><path d="M593 318h14l-3 12h-8z" fill="var(--butter)"/></g>
+      <g fill="var(--sky)"><rect x="470" y="330" width="22" height="34" rx="11"/><rect x="510" y="330" width="22" height="34" rx="11"/><rect x="668" y="330" width="22" height="34" rx="11"/><rect x="708" y="330" width="22" height="34" rx="11"/></g>
+      <path d="M0 380C200 360 380 372 600 370S1000 360 1200 376V420H0z" fill="var(--h2)"/>
+      <use href="#tree" x="300" y="372"/><use href="#tree" x="372" y="388" transform="scale(1)"/><use href="#tree" x="840" y="380"/><use href="#tree" x="912" y="392"/><use href="#tree" x="120" y="396"/><use href="#tree" x="1090" y="394"/>
+      <g fill="var(--rose)">
+        <g transform="translate(140 0)"><use class="pt" href="#petal" style="animation-duration:11s"/></g>
+        <g transform="translate(330 0)"><use class="pt" href="#petal" style="animation-duration:14s;animation-delay:-5s"/></g>
+        <g transform="translate(470 0)"><use class="pt" href="#petal" style="animation-duration:12s;animation-delay:-8s"/></g>
+        <g transform="translate(760 0)"><use class="pt" href="#petal" style="animation-duration:13s;animation-delay:-2s"/></g>
+        <g transform="translate(1010 0)"><use class="pt" href="#petal" style="animation-duration:10s;animation-delay:-6s"/></g>
+        <g transform="translate(1130 0)"><use class="pt" href="#petal" style="animation-duration:15s;animation-delay:-10s"/></g>
+      </g>
+      <g fill="var(--peach)">
+        <g transform="translate(240 0)"><use class="pt" href="#petal" style="animation-duration:12.5s;animation-delay:-3s"/></g>
+        <g transform="translate(650 0)"><use class="pt" href="#petal" style="animation-duration:16s;animation-delay:-11s"/></g>
+        <g transform="translate(880 0)"><use class="pt" href="#petal" style="animation-duration:11.5s;animation-delay:-7s"/></g>
+        <g transform="translate(40 0)"><use class="pt" href="#petal" style="animation-duration:13.5s;animation-delay:-9s"/></g>
+      </g>
+    </svg>
+  </div>
+</div></header>
+
+<style>
+.today{background:var(--lav)}
+.tbox{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;perspective:1200px}
+.tcard{background:var(--card);border-radius:28px;padding:clamp(22px,3vw,36px);border:1px solid var(--line);transform-style:preserve-3d}
+.tcard.flip{animation:flip .7s ease}
+@keyframes flip{0%{transform:rotateX(0)}50%{transform:rotateX(90deg);opacity:.3}100%{transform:rotateX(0)}}
+.tcard .lbl{font-weight:700;color:var(--acc);font-size:15px}
+.tcard q{display:block;font-family:"Cormorant Garamond",serif;font-size:clamp(26px,3.2vw,38px);line-height:1.15;font-weight:600;margin:8px 0 12px;quotes:none}
+.tcard .meta{color:var(--mut);font-size:14.5px}
+.btn{font:inherit;font-weight:700;font-size:16px;border:0;border-radius:999px;padding:12px 22px;min-height:44px;cursor:pointer;background:var(--acc);color:var(--bg);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+@media(max-width:640px){.tbox{grid-template-columns:1fr}}
+</style>
+<section class="band today"><div class="wrap tbox">
+  <div class="tcard" id="tcard"><div class="lbl" id="tlbl">Bugungi hikmat</div><q id="tq"></q><div class="meta" id="tmeta"></div></div>
+  <button class="btn" id="rnd" type="button">Boshqa hikmat ✦</button>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:start}
+.tl{list-style:none;margin:0;padding:0;border-left:2px dashed var(--line)}
+.tl li{position:relative;padding:0 0 22px 26px}
+.tl li::before{content:"";position:absolute;left:-9px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--c,var(--rose));border:3px solid var(--bg)}
+.tl .y{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:26px;line-height:1.1;display:block;white-space:nowrap}
+.tl p{margin:2px 0 0;color:var(--mut)}
+.chain{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-top:18px}
+.pir{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:12px 8px;text-align:center;font-size:14px;font-weight:700;line-height:1.25;cursor:pointer;display:grid;justify-items:center;gap:6px;min-height:44px;transition:transform .25s,background .25s,border-color .25s}
+.pir small{display:block;font-weight:600;color:var(--mut);font-size:13px}
+.pir svg{width:48px;height:48px}
+.pir:hover{transform:translateY(-4px)}
+.pir:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.pir[aria-selected=true]{background:var(--c);border-color:var(--acc);animation:bob 3s ease-in-out infinite}
+.pir .k{font-family:"Cormorant Garamond",serif;font-size:20px;line-height:1;color:var(--acc)}
+.ppan{margin-top:14px;background:var(--card);border-radius:28px;border:1px solid var(--line);padding:clamp(20px,3vw,34px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr);gap:clamp(18px,3vw,40px);border-top:10px solid var(--c)}
+.ppan.in{animation:pin .55s cubic-bezier(.2,.8,.2,1)}
+@keyframes pin{from{opacity:0;transform:translateY(16px)}}
+.ppan .art{width:110px;height:110px;border-radius:50%;background:var(--c);display:grid;place-items:center;margin-bottom:14px}
+.ppan .art svg{width:76px;height:76px}
+.ppan h3{font-size:clamp(28px,3vw,36px)}
+.ppan .lq{color:var(--acc);font-weight:700;margin:6px 0 14px}
+.ppan dl{margin:0;display:grid;gap:8px}
+.ppan dt{font-size:13.5px;font-weight:700;color:var(--mut)}
+.ppan dd{margin:0;font-size:15.5px}
+.ppan h4{font-family:"Cormorant Garamond",serif;font-size:23px;margin:0 0 8px}
+.ppan ul{margin:0 0 16px;padding-left:20px;display:grid;gap:6px}
+.ppan .say{background:var(--c);border-radius:18px;padding:14px 18px;font-family:"Cormorant Garamond",serif;font-size:21px;line-height:1.3;font-weight:600}
+.ppan .say small{display:block;font-family:Nunito,sans-serif;font-size:13.5px;font-weight:600;color:var(--mut);margin-top:6px}
+.pnav{display:flex;gap:8px;margin-top:16px}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.legend{background:var(--peach);border-radius:24px;padding:20px 22px;margin-top:22px}
+.legend p{margin:0}
+@media(max-width:860px){.two{grid-template-columns:1fr}.chain{grid-template-columns:repeat(4,minmax(0,1fr))}.ppan{grid-template-columns:1fr}}
+@media(max-width:460px){.chain{grid-template-columns:repeat(2,minmax(0,1fr))}.pir:last-child{grid-column:1/-1}}
+</style>
+<section class="band" id="hayot"><div class="wrap">
+  <div class="two">
+    <div>
+      <h2>Revgarlik bog‘bon va “oy yuzli” pir</h2>
+      <p class="lead" style="margin-top:14px">Xoja Muhammad Orif Revgariy Buxorodan shimolroqdagi Revgar qishlog‘ida (hozirgi Shofirkon tumani) tug‘ilgan. Zamondoshlari uning yuzi oydek nurli bo‘lgani uchun “Mohitobon” deb atashgan. Butun umr bog‘bonlik bilan kun ko‘rgani rivoyat qilinadi.</p>
+      <p class="lead">U Abduxoliq G‘ijduvoniy huzurida uzoq yillar tasavvuf ilmini o‘rganib, uning to‘rt xalifasidan biri bo‘ldi. Bahouddin Naqshbandning ma’naviy ustozlari silsilasida turadi va “Yetti pir”ning ikkinchisi sanaladi.</p>
+      <div class="legend"><p><b>Rivoyat:</b> Chingizxon Buxoroga yurish qilganida Revgardan o‘tgan, qishloq ahli qochganda Xoja Orif xotirjam ishini davom ettirgan. Bu xotirjamlikdan hayratlangan xon qishloqqa tegmaslikni buyurgan, deyiladi. Hikoyaning tarixiy aniqligini tasdiqlab bo‘lmaydi.</p></div>
+    </div>
+    <ol class="tl">
+      <li style="--c:var(--mint)"><span class="y">taxm. 1165</span><p>Revgar qishlog‘ida tavallud topgan (manbalarda XII asr o‘rtalari deb ham ko‘rsatiladi).</p></li>
+      <li style="--c:var(--sky)"><span class="y">Yoshlik yillari</span><p>Abduxoliq G‘ijduvoniy (vaf. 1179) xizmatiga kirib, irshod uchun ijozat olgan; Xojagon tariqati odob va zikrini o‘zlashtirgan.</p></li>
+      <li style="--c:var(--peach)"><span class="y">XIII asr boshi</span><p>Mo‘g‘ul bosqini davrida Xojagon jamoasiga boshchilik qilgan.</p></li>
+      <li style="--c:var(--rose)"><span class="y">1225</span><p>Muridi Xoja Naimning iltimosiga ko‘ra Nur qishlog‘ida (hozirgi Nurota) “Orifnoma”ni yozgani aytiladi.</p></li>
+      <li style="--c:var(--lav)"><span class="y">Vafoti</span><p>Sanasi manbalarda turlicha: o‘zbek manbalarida 1259, “Rashahot”ga tayangan manbalarda 616 h. (1219). Shofirkondagi maqbarada dafn etilgan.</p></li>
+      <li style="--c:var(--butter)"><span class="y">Merosi</span><p>O‘rniga Xoja Mahmud Anjir Fag‘naviyni tayinlagan; ta’limoti Naqshbandiya tariqatiga ulangan.</p></li>
+    </ol>
+  </div>
+  <h3 style="margin-top:34px">Buxoroning yetti piri</h3>
+  <p style="color:var(--mut);margin:6px 0 0">Pirni tanlang: qisqa tarjimai holi va ilmiy merosi ochiladi.</p>
+  <div class="chain" id="chain" role="tablist" aria-label="Buxoroning yetti piri"></div>
+  <div class="ppan" id="ppan" role="tabpanel" aria-live="polite"></div>
+</div></section>
+
+<style>
+.asar{background:var(--mint)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px 0 28px}
+.fact{background:var(--card);border-radius:22px;padding:18px 20px}
+.fact b{display:block;font-size:17px;margin-bottom:4px}
+.fact p{margin:0;color:var(--mut);font-size:15.5px}
+.strip{background:var(--card);border-radius:26px;padding:20px 18px 14px}
+.strip h3{margin-bottom:4px}
+.mos{display:grid;gap:10px;margin-top:16px}
+.mrow{display:grid;grid-template-columns:15em minmax(0,1fr);gap:12px;align-items:center}
+.mrow>span{font-weight:700;font-size:15px}
+.dots{display:flex;flex-wrap:wrap;gap:6px}
+.dots i{display:block;width:26px;height:26px;border-radius:50%;background:var(--c);border:1.5px solid color-mix(in srgb,var(--ink) 18%,transparent);cursor:pointer;transition:transform .2s;animation:pop .5s both}
+.dots i:hover,.dots i:focus-visible,.dots i.on{transform:scale(1.3);outline:none;border-color:var(--acc)}
+@keyframes pop{from{transform:scale(0)}}
+.keys{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:12px;font-size:14px;color:var(--mut)}
+.keys span{display:inline-flex;align-items:center;gap:6px}.keys span::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--c)}
+.tip{min-height:48px;margin-top:10px;font-size:15px}
+@media(max-width:760px){.facts{grid-template-columns:1fr}.mrow{grid-template-columns:1fr;gap:6px}}
+</style>
+<section class="band asar" id="asar"><div class="wrap">
+  <h2>“Orifnoma”: shogirdlarga murojaat va nasihat</h2>
+  <p class="lead" style="margin-top:14px;color:var(--ink)">Asar tariqat ahliga xitob va o‘git shaklida yozilgan. Unda tasavvuf maqomlari, ma’rifat va valiylik odobi haqidagi qarashlar hamda ustozi G‘ijduvoniy hayotidan rivoyatlar jamlangan. Revgariy tavbani alohida ulug‘lab, uni Islomning tug‘ilishi deb ta’riflagan.</p>
+  <div class="facts">
+    <div class="fact"><b>Revgariyning o‘z hikmatlari</b><p>Tajarrud, fano, shariat, tavba, hol va maqom, orif va olim farqi (1–16-hikmatlar).</p></div>
+    <div class="fact"><b>Mashoyixlar so‘zlari</b><p>Boyazid Bistomiy, Robia Adaviya, Hasan Basriy kabi zotlardan naqllar (17–56).</p></div>
+    <div class="fact"><b>Ibratli hikoyatlar</b><p>Fuzayl Iyoz, Sufyon Savriy, Abu Turob, Yahyo Roziy, G‘ijduvoniy haqidagi ibratlar (57–70).</p></div>
+  </div>
+  <div class="strip">
+    <h3>Hikmatlar mozaikasi</h3>
+    <p style="color:var(--mut);margin:0;font-size:15px">Har bir doiracha — bitta hikmat, o‘z mavzusi rangida. Doirachani bosing.</p>
+    <div class="mos" id="mos"></div>
+    <div class="tip" id="ptip">Doirachani tanlang, shu yerda hikmat mazmuni chiqadi.</div>
+  </div>
+</div></section>
+
+<style>
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:26px}
+.tm{all:unset;box-sizing:border-box;display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 14px;background:var(--c);border-radius:24px;padding:20px;cursor:pointer;transition:transform .3s,box-shadow .3s}
+.tm:hover,.tm:focus-visible{transform:translateY(-5px) rotate(-.6deg);box-shadow:0 14px 28px -18px color-mix(in srgb,var(--ink) 60%,transparent)}
+.tm:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.tm svg{grid-row:span 3;width:56px;height:56px}
+.tm b{font-family:"Cormorant Garamond",serif;font-size:24px;line-height:1.1}
+.tm .n{font-size:14px;font-weight:700;color:var(--acc)}
+.tm .d{display:block;font-size:15px;color:var(--ink);opacity:.85}
+.tm:hover svg .spin{animation:spin 3s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.spin{transform-origin:center;transform-box:fill-box}
+</style>
+<section class="band" id="bolimlar"><div class="wrap">
+  <h2>Hikmatlar yetti mavzuli bo‘limda</h2>
+  <p class="lead" style="margin-top:14px">Har bir hikmat asosiy tasavvufiy tushunchasiga qarab bitta bo‘limga ajratildi. Bo‘limni bossangiz, quyida faqat uning hikmatlari qoladi.</p>
+  <div class="tgrid" id="tgrid"></div>
+</div></section>
+
+<style>
+.fil{background:var(--sky)}
+.fgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);margin-top:24px}
+.rows{display:grid;gap:12px}
+.row{display:grid;grid-template-columns:8.5em minmax(0,1fr) 2.5em;align-items:center;gap:10px;background:none;border:0;font:inherit;color:inherit;text-align:left;padding:4px;border-radius:12px;cursor:pointer;min-height:44px}
+.row:hover,.row:focus-visible{background:color-mix(in srgb,var(--card) 60%,transparent);outline:none}
+.row .bar{height:22px;background:color-mix(in srgb,var(--card) 70%,transparent);border-radius:999px;overflow:hidden}
+.row .bar i{display:block;height:100%;width:var(--w);background:var(--c);border-radius:999px;animation:grow 1.2s cubic-bezier(.2,.8,.2,1)}
+@keyframes grow{from{width:0}}
+.row b{font-weight:800}.row em{font-style:normal;text-align:right;font-weight:800}
+.defs{display:grid;gap:10px}
+.def{background:var(--card);border-radius:18px;padding:12px 16px}
+.def b{color:var(--acc)}
+.def p{margin:2px 0 0;font-size:15px;color:var(--mut)}
+@media(max-width:820px){.fgrid{grid-template-columns:1fr}}
+</style>
+<section class="band fil" id="falsafa"><div class="wrap">
+  <h2>Falsafiy jihatdan: axloq yetakchi</h2>
+  <p class="lead" style="margin-top:14px;color:var(--ink)" id="fsum">Har bir hikmat bir yoki ikki falsafiy yo‘nalishga kiritilgan.</p>
+  <div class="fgrid">
+    <div class="rows" id="frows"></div>
+    <div class="defs">
+      <div class="def"><b>Axloqiy</b><p>Insonning xulqi, odobi, nafs tarbiyasi va jamiyatdagi muomalasi.</p></div>
+      <div class="def"><b>Antropologik</b><p>Inson tabiati: qalb, nafs, ruh va insonning olamdagi o‘rni.</p></div>
+      <div class="def"><b>Ontologik</b><p>Borliq haqidagi qarash: Haq, dunyo, oxirat, o‘lim va hayot.</p></div>
+      <div class="def"><b>Gnoseologik</b><p>Bilish nazariyasi: ma’rifat, kashf, dalil va qalb orqali anglash.</p></div>
+      <div class="def"><b>Aksiologik</b><p>Qadriyatlar: nimani ulug‘ va nimani arzimas bilish, muhabbat va rizo.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.ctrl{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr) auto;gap:10px;margin:22px 0 12px;align-items:end}
+.ctrl label{display:grid;gap:4px;font-size:14px;font-weight:700;color:var(--mut)}
+.ctrl input,.ctrl select{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:10px 12px;min-height:44px;width:100%}
+.ctrl input:focus,.ctrl select:focus{outline:3px solid var(--lav);border-color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.chip{font:inherit;font-size:15px;font-weight:700;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;transition:background .2s,transform .2s}
+.chip[aria-pressed=true]{background:var(--c,var(--lav));border-color:var(--acc)}
+.chip:hover{transform:translateY(-2px)}.chip:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.count{color:var(--mut);font-size:15px;margin:6px 0 14px}
+.who-ch{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px;font-size:14px;color:var(--mut);align-items:center}
+.who-ch button{font:inherit;font-size:14px;border:0;background:var(--lilac);color:var(--ink);border-radius:999px;padding:6px 12px;min-height:36px;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.hk{background:var(--card);border-radius:22px;padding:18px;border:1px solid var(--line);border-top:8px solid var(--c);display:flex;flex-direction:column;gap:10px;animation:up .5s both;transition:transform .25s,box-shadow .25s}
+.hk:hover{transform:translateY(-4px);box-shadow:0 16px 30px -20px color-mix(in srgb,var(--ink) 55%,transparent)}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.hk .top{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.hk .no{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:30px;line-height:1;width:46px;height:46px;border-radius:50%;background:var(--c);display:grid;place-items:center;flex:none}
+.hk .th{font-size:13.5px;font-weight:700;color:var(--mut);text-align:right}
+.hk p{margin:0;font-size:16px;line-height:1.5}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;font-weight:700;background:var(--lilac);border-radius:999px;padding:3px 10px}
+.hk .meta{font-size:13.5px;color:var(--mut);margin-top:auto;border-top:1px dashed var(--line);padding-top:8px}
+.hk .meta b{color:var(--ink)}
+.empty{padding:40px;text-align:center;background:var(--card);border-radius:22px;color:var(--mut)}
+@media(max-width:860px){.ctrl{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ctrl label:first-child{grid-column:1/-1}}
+@media(max-width:460px){.ctrl{grid-template-columns:1fr}}
+</style>
+<section class="band" id="hikmatlar"><div class="wrap">
+  <h2>Barcha 70 hikmat</h2>
+  <p class="lead" style="margin-top:14px">Har bir hikmatning qisqacha mazmuni. So‘z, bo‘lim, falsafiy yo‘nalish yoki muallif bo‘yicha saralang.</p>
+  <div class="ctrl">
+    <label for="q">Qidirish<input id="q" type="search" placeholder="masalan: tavba, Robia, qalb" autocomplete="off"></label>
+    <label for="ph">Falsafiy tasnif<select id="ph"><option value="">Barchasi</option><option>Axloqiy</option><option>Antropologik</option><option>Ontologik</option><option>Gnoseologik</option><option>Aksiologik</option></select></label>
+    <label for="au">Muallif<select id="au"><option value="">Barchasi</option><option value="R">Orif Revgariy</option><option value="M">Mashoyixlar</option></select></label>
+    <button class="btn ghost" id="reset" type="button">Tozalash</button>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="who-ch" id="names"><span>Tilga olingan siymolar:</span></div>
+  <div class="count" id="count"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.atm{background:var(--peach)}
+.gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:24px}
+.gl details{background:var(--card);border-radius:18px;padding:0;transition:background .2s}
+.gl summary{cursor:pointer;list-style:none;padding:14px 18px;font-weight:800;font-size:17px;display:flex;justify-content:space-between;align-items:center;min-height:44px}
+.gl summary::after{content:"+";font-size:22px;color:var(--acc);transition:transform .3s}
+.gl details[open] summary::after{transform:rotate(45deg)}
+.gl summary::-webkit-details-marker{display:none}
+.gl details p{margin:0;padding:0 18px 16px;color:var(--mut);font-size:15.5px}
+.gl summary:focus-visible{outline:3px solid var(--acc);border-radius:18px}
+</style>
+<section class="band atm" id="atamalar"><div class="wrap">
+  <h2>Tasavvufiy atamalar lug‘ati</h2>
+  <p class="lead" style="margin-top:14px;color:var(--ink)">Hikmatlarda uchraydigan asosiy tushunchalarning qisqa, umumiy izohlari. Atamani bosib oching.</p>
+  <div class="gl" id="gl"></div>
+</div></section>
+
+<style>
+.src{background:var(--lav)}
+.src ul{margin:18px 0 0;padding-left:20px;display:grid;gap:8px;max-width:900px}
+.src li{padding-left:4px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:34px;padding-top:18px;border-top:1px solid color-mix(in srgb,var(--ink) 15%,transparent);color:var(--mut);font-size:14.5px}
+</style>
+<footer class="band src" id="manbalar"><div class="wrap">
+  <h2>Manbalar</h2>
+  <ul>
+    <li>Xoja Orif Revgariy, “Orifnoma” — hikmatlarning tasavvufiy va falsafiy tasnifi bo‘yicha tadqiqot materiali.</li>
+    <li><a href="https://president.uz/oz/lists/view/2462">president.uz</a> — “Yetti pir” va ularning ketma-ketligi.</li>
+    <li><a href="https://journal.fdu.uz/index.php/sjfsu/article/view/7379">Farg‘ona davlat universiteti ilmiy jurnali</a> — Xoja Orif Revgariy hayoti va ma’naviy merosi.</li>
+    <li><a href="https://cyberleninka.ru/article/n/orif-revgari-the-second-pyr-of-bukhara-sharif">CyberLeninka</a> — “Orif Revgari — the second pyr of Bukhara Sharif”.</li>
+    <li><a href="https://en.wikipedia.org/wiki/Arif_Riwgari">Wikipedia: Arif Riwgari</a> — G‘ijduvoniyning to‘rt xalifasi, vorisi Mahmud Anjir Fag‘naviy, vafot sanasi (616 h.).</li>
+    <li><a href="https://naqshbandi.uk/naqshbandi-mujadidi/arif-reogri-ra/174-khwaja-arif-riwgari-616-ah">naqshbandi.uk</a> — “Rashahot ayn ul-hayot” va “Hazarot ul-quds” asosidagi tarjimai hol.</li>
+    <li><a href="https://oriens.uz/media/journalarticles/19_Yoldoshev_Dilshod_Mamurovich_159-162.pdf">Oriental Renaissance jurnali</a> — G‘ijduvoniy rashhalari va asarlari.</li>
+    <li><a href="https://cyberleninka.ru/article/n/ziyarah-tourism-mahmud-anjir-fagnaviy-the-third-pyr-of-bukhara-sharif">CyberLeninka</a> — Mahmud Anjir Fag‘naviy va jahriya zikr.</li>
+    <li><a href="https://en.wikipedia.org/wiki/Mahmood_Anjir_Faghnawi">Wikipedia</a>: Mahmud Anjir Fag‘naviy, <a href="https://en.wikipedia.org/wiki/Ali_Ramitani">Ali Romitaniy</a>, <a href="https://en.wikipedia.org/wiki/Amir_Kulal">Amir Kulol</a>, <a href="https://en.wikipedia.org/wiki/Baha%27_al-Din_Naqshband">Bahouddin Naqshband</a>.</li>
+    <li><a href="https://www.iranicaonline.org/?p=6492">Encyclopaedia Iranica</a> — Bahouddin Naqshband (1318–1389).</li>
+    <li><a href="https://islamansiklopedisi.org.tr/ali-ramiteni">TDV İslâm Ansiklopedisi</a> — Ali Romitaniy.</li>
+    <li><a href="https://uzbekistan.travel/en/o/sayyid-amir-kulol-great-feast-bukhara/">Uzbekistan.travel</a> — Sayyid Amir Kulol.</li>
+    <li><a href="https://eurasia.travel/uzbekistan/bukhara/khoja-muhammad-orif-ar-revgariy-tomb/">Eurasia.Travel</a> — Shofirkondagi maqbara va Chingizxon haqidagi rivoyat.</li>
+  </ul>
+  <p style="margin-top:16px;color:var(--mut);font-size:14.5px">Bo‘limlarga ajratish, atamalar izohi va pirlar haqidagi qisqa bayonlar ushbu sayt uchun tayyorlangan umumiy talqin.</p>
+  <div class="foot"><span>Orifnoma hikmatlari · Xoja Orif Revgariy merosi</span><a href="#top">Yuqoriga ↑</a></div>
+</div></footer>
+
+<script>
+{
+const T={
+ zuhd:{n:"Qalb, nafs va zuhd",c:"var(--mint)",d:"Dunyodan ko‘ngil uzish, tajarrud, faqr va qalb pokligi.",i:'<circle cx="28" cy="28" r="26" fill="var(--card)"/><path class="spin" d="M16 40C16 24 26 14 42 14C42 30 32 40 16 40Z" fill="var(--tree)" stroke="var(--ink)" stroke-width="1.5"/><path d="M16 40L34 22" stroke="var(--ink)" stroke-width="1.5"/>'},
+ marifat:{n:"Ma’rifat, tavhid va mushohada",c:"var(--lav)",d:"Haqni qalb bilan tanish, hol va maqom, kashf, orif va olim farqi.",i:'<circle cx="28" cy="28" r="26" fill="var(--card)"/><g class="spin"><path d="M28 8l5 12 12 2-9 8 3 13-11-7-11 7 3-13-9-8 12-2z" fill="var(--butter)" stroke="var(--ink)" stroke-width="1.5"/></g>'},
+ muhabbat:{n:"Muhabbat, rizo, shukr va sabr",c:"var(--rose)",d:"Ilohiy muhabbat, taqdirga rizo, mashaqqatda ham shukr.",i:'<circle cx="28" cy="28" r="26" fill="var(--card)"/><g class="spin"><circle cx="28" cy="19" r="7" fill="var(--rose)" stroke="var(--ink)" stroke-width="1.4"/><circle cx="37" cy="28" r="7" fill="var(--rose)" stroke="var(--ink)" stroke-width="1.4"/><circle cx="28" cy="37" r="7" fill="var(--rose)" stroke="var(--ink)" stroke-width="1.4"/><circle cx="19" cy="28" r="7" fill="var(--rose)" stroke="var(--ink)" stroke-width="1.4"/><circle cx="28" cy="28" r="5" fill="var(--butter)"/></g>'},
+ odob:{n:"Odob, suhbat va axloq",c:"var(--peach)",d:"Kibr, riyo va da’vodan saqlanish, sukut, kamtarlik, suhbat odobi.",i:'<circle cx="28" cy="28" r="26" fill="var(--card)"/><path d="M12 18c6-2 12-1 16 3v20c-4-4-10-5-16-3zM44 18c-6-2-12-1-16 3v20c4-4 10-5 16-3z" fill="var(--peach)" stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round"/>'},
+ shariat:{n:"Shariat, ibodat va tavba",c:"var(--sky)",d:"Sunnatga ergashish, ixlosli ibodat, chin tavba va bandalik.",i:'<circle cx="28" cy="28" r="26" fill="var(--card)"/><path d="M16 44V26C16 18 24 12 28 10C32 12 40 18 40 26V44Z" fill="var(--sky)" stroke="var(--ink)" stroke-width="1.5"/><path d="M23 44V30C23 26 26 23 28 22C30 23 33 26 33 30V44" fill="var(--card)" stroke="var(--ink)" stroke-width="1.5"/>'},
+ valiy:{n:"Irshod, valiylik va karomat",c:"var(--butter)",d:"Murshid va murid, valiylarning belgilari, karomat va da’vo farqi.",i:'<circle cx="28" cy="28" r="26" fill="var(--card)"/><rect x="21" y="26" width="14" height="18" rx="3" fill="var(--butter)" stroke="var(--ink)" stroke-width="1.5"/><path class="spin" d="M28 10C33 16 33 21 28 23C23 21 23 16 28 10Z" fill="var(--peach)" stroke="var(--ink)" stroke-width="1.5"/>'},
+ mavt:{n:"O‘limni yod etish va xavf",c:"var(--lilac)",d:"Dunyoda yo‘lovchidek yashash, qabrni yodda tutish, to‘rt xavf.",i:'<circle cx="28" cy="28" r="26" fill="var(--card)"/><g class="spin"><path d="M19 12h18M19 44h18M21 12c0 10 14 10 14 16s-14 6-14 16M35 12c0 10-14 10-14 16s14 6 14 16" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"/><path d="M24 40c2-4 6-4 8 0z" fill="var(--butter)"/></g>'}
+};
+const H=[
+[1,"Tajarrud orqali ilohiy sirlarga erishish, nafsga ergashish qalbni o‘ldirishi","R","46–47","Tajarrud, nafs","Gnoseologik, antropologik","zuhd"],
+[2,"Allohdan o‘zga narsalardan uzilib Unga yaqinlashish, nafsdan poklanish va vaqtni g‘animat bilish","R","47–48","Fano, qurb, uns, vaqt","Ontologik, antropologik","marifat"],
+[3,"Qur’on, hadis va ahlulloh so‘zlaridan nasihat olib, boshqalarni ham to‘g‘ri yo‘lga boshlash","R","48","Irshod, suhbat","Gnoseologik, axloqiy","valiy"],
+[4,"Sunnat va shariatga to‘liq ergashmasdan visolga erishib bo‘lmasligi","R","49","Shariat, sunnat, visol","Axloqiy, aksiologik","shariat"],
+[5,"“O‘limdan oldin o‘lish”: dunyo va nafs istaklaridan voz kechish, qanoat, riyozat va zikr","R","49–50","Fano, zuhd, riyozat, zikr","Antropologik, axloqiy","zuhd"],
+[6,"Bandaning qabul yoki rad etilishi qalbining pokligiga bog‘liqligi","R","50","Qalb, safolik","Antropologik, axloqiy","zuhd"],
+[7,"Komil mo‘minning ne’mat kelganda quvonmasligi, ketganda qayg‘urmasligi","R","50","Rizo, zuhd","Axloqiy, aksiologik","muhabbat"],
+[8,"Dunyoda g‘arib yoki yo‘lovchidek yashash, uyni qabrdek bilish","R","50–51","Zuhd, g‘urbat, mavtni yod etish","Ontologik, axloqiy","mavt"],
+[9,"Qurb va muhabbat maqomiga yetgan bandadan ham ibodat soqit bo‘lmasligi","R","51","Qurb, muhabbat, ubudiyat","Axloqiy, aksiologik","shariat"],
+[10,"Iymon va ma’rifat ne’matiga shukr qilish, kufr va shirkdan qo‘rqish","R","51–52","Shukr, tavhid, xavf","Ontologik, aksiologik","marifat"],
+[11,"Tavba soliklar yo‘lining boshlanishi, uzoqlikdan yaqinlikka qaytish ekani","R","52","Tavba","Antropologik, axloqiy","shariat"],
+[12,"Hol ilohiy in’om, maqom esa sa’y-harakat samarasi; vajd, kashf, ma’rifat va mushohada bosqichlari","R","52–54","Hol, maqom, kashf, mushohada","Gnoseologik, ontologik","marifat"],
+[13,"Dunyoga bog‘langan solik ma’naviy parvoz qila olmasligi","R","54","Tajarrud, talab","Antropologik, axloqiy","zuhd"],
+[14,"Orif va olim farqi: orif Haqqa Haq vositasida, olim dalil vositasida qaraydi","R","54","Ma’rifat, vajd","Gnoseologik","marifat"],
+[15,"Orifning har kuni o‘lim, kafan va qabrni yodda tutishi","R","55","Mavtni yod etish, zuhd","Ontologik, axloqiy","mavt"],
+[16,"Mashoyixlar so‘zini tinglash tavfiq, qalb yumshashi va rizoga sabab bo‘lishi","R","55","Suhbat, tavfiq, rizo","Gnoseologik, aksiologik","odob"],
+[17,"Qashshoqlikdan qo‘rqish nifoq belgisi ekani","M","55","Faqr, tavakkul","Axloqiy","zuhd"],
+[18,"Boylar suhbatini faqirlarnikidan ustun ko‘rish qalbni o‘ldirishi","M","55","Faqr, suhbat","Axloqiy, aksiologik","odob"],
+[19,"Odob ahrorlarning ziynati ekani","M","55","Adab","Axloqiy","odob"],
+[20,"Ma’rifat yo‘li Allohga muhtojlikni chin dildan izhor etish ekani","M","55","Ma’rifat, faqr","Gnoseologik","marifat"],
+[21,"Haq yo‘li banda uchun ochiq, Haqdan to‘silish mumkin emasligi","M","56","Qurb, tariqat","Ontologik","marifat"],
+[22,"Haqqa yetishning boshlanishi hijron ekani","M","56","Hijron, suluk","Ontologik, antropologik","marifat"],
+[23,"Valiylarning uch belgisi: martabada kamtarlik, boylikda zuhd, kuchda zaiflarga o‘xshash","M","56","Valiylik, tavozu, zuhd","Axloqiy, antropologik","valiy"],
+[24,"Muridning dunyo molini ko‘paytirishga urinishi uning baxtsizligi va xorligi belgisi","M","56","Iroda, zuhd","Axloqiy, aksiologik","zuhd"],
+[25,"Bandalikdan voz kechish Rabbni inkor etish ekani","M","56","Ubudiyat, tavhid","Ontologik","shariat"],
+[26,"Halokat sababi: farzni tark etib nafl bilan mashg‘ul bo‘lish va qalbsiz ibodat","M","56","Ibodat, ixlos","Axloqiy","shariat"],
+[27,"Valiy Allohning do‘stini do‘st, dushmanini dushman tutuvchi kishi ekani","M","57","Valiylik","Axloqiy","valiy"],
+[28,"Ma’rifatning eng yuqori darajasi odamlar va rizq tashvishidan uzoqlashish ekani","M","57","Ma’rifat, uzlat, tavakkul","Gnoseologik","marifat"],
+[29,"Tavhid qalbda Allohdan boshqa narsaning hozir bo‘lmasligi ekani","M","57","Tavhid","Ontologik","marifat"],
+[30,"Ochlik zohidlarning, zikr esa oriflarning taomi ekani","M","57","Zuhd, zikr","Antropologik, axloqiy","zuhd"],
+[31,"G‘arib do‘stlar huzuridan uzoqlashgan kishi ekani","M","57","G‘urbat","Antropologik","zuhd"],
+[32,"Allohdan o‘zga narsa bilan ulug‘lanish xorlikka olib kelishi","M","57","Tavozu, kibr","Axloqiy, aksiologik","odob"],
+[33,"Ibodati sababli o‘zini gunohkorlardan ustun qo‘yish gunohdan ham yomonroq ekani","M","57","Ujb, kibr","Axloqiy","odob"],
+[34,"Haq yo‘lida uzilish belgisi Allohdan chalg‘ituvchi narsalar bilan mashg‘ul bo‘lmaslik ekani","M","57–58","Tajarrud","Axloqiy, antropologik","zuhd"],
+[35,"Tan bilan dunyoda, qalb bilan oxiratda bo‘lish","M","58","Zuhd, qalb","Antropologik, ontologik","zuhd"],
+[36,"Ma’rifat qalbning Allohning yagonaligini anglashi ekani","M","58","Ma’rifat, tavhid","Gnoseologik, ontologik","marifat"],
+[37,"Gunohni davom ettirib kechirim so‘raganning tavbasi qabul bo‘lmasligi","M","58","Tavba","Axloqiy","shariat"],
+[38,"Begona bilan suhbat eng tor zindonga teng ekani","M","58","Suhbat","Axloqiy","odob"],
+[39,"Amalini ko‘rsatuvchi maqtanchoq, holini ko‘rsatuvchi muddaiy ekani","M","58","Riyo, da’vo","Axloqiy","odob"],
+[40,"Gunohkor yolg‘on da’vogardan yaxshiroq ekani","M","58","Da’vo, tavba","Axloqiy, aksiologik","odob"],
+[41,"O‘z ixtiyori bilan karomat ko‘rsatuvchi muddaiy, ixtiyorsiz karomat sodir bo‘lgan esa valiy ekani","M","59","Karomat, valiylik","Antropologik, gnoseologik","valiy"],
+[42,"Dunyo bandani Allohdan to‘suvchi parda ekani","M","59","Dunyo, hijob, zuhd","Ontologik, aksiologik","zuhd"],
+[43,"Sukut ko‘pincha so‘zdan go‘zalroq ekani","M","59","Samt","Axloqiy","odob"],
+[44,"O‘z nafsini ulug‘ tutgan kishi dunyoda xor bo‘lishi","M","59","Nafs, tavozu","Axloqiy","odob"],
+[45,"Fatvoga amal qiluvchi shayxgina komil, aks holda vasvasa xavfi borligi","M","59","Shayx, shariat","Axloqiy, gnoseologik","valiy"],
+[46,"Ne’mat berilishi va berilmasligi teng bo‘lgan kishi muhabbat cho‘qqisiga yetishi","M","59","Muhabbat, rizo","Aksiologik","muhabbat"],
+[47,"Dinning asosi yumshoqlik, uning asosi sabr; Boyazid Bistomiyning uch xavfi","M","59–60","Hilm, sabr, xavf","Axloqiy, antropologik","muhabbat"],
+[48,"Robia Adaviyaning sham, igna va soch tolasi orqali Hasan Basriyga nasihati","M","60","Isor, xizmat, tariqat","Axloqiy, aksiologik","odob"],
+[49,"Orif qalbni Allohdan so‘rab, yana Unga topshiradi, uning siri yashirin qoladi","M","61","Qalb, taslim, sir","Antropologik, gnoseologik","marifat"],
+[50,"Ma’rifat samarasi Allohga yuzlanish ekani","M","61","Ma’rifat, tavajjuh","Gnoseologik","marifat"],
+[51,"Mashaqqatga ne’mat kabi shukr qilgandan Haq rozi bo‘lishi","M","61","Shukr, sabr, rizo","Axloqiy, aksiologik","muhabbat"],
+[52,"Solik uyda G‘affor, tashqarida Jabbor ismlari tajallisini ko‘rishi","M","61","Asmo va sifatlar tajallisi","Ontologik, gnoseologik","marifat"],
+[53,"Yaratuvchini ko‘rish yaratilganni o‘rganishdan chalg‘itishi","M","61","Mushohada, fano","Gnoseologik, ontologik","marifat"],
+[54,"Fir’avnning “Men buyuk Rabbingizman” da’vosiga ishora qilingan shathiyona hamd","M","61","Tavhid, shathiyot","Ontologik","marifat"],
+[55,"“Hech bir ayolning yoqasidan bosh o‘sib chiqmagan” degan ramziy so‘z","M","61","Talqin talab","Talqin talab","marifat"],
+[56,"Robia Adaviya kasalligi: haqiqiy bandalik sabr, shukr va lazzatdan ham yuqori, Do‘stni mushohada qilib zarbani sezmaslik","M","62","Muhabbat, sabr, shukr, mushohada","Aksiologik, gnoseologik","muhabbat"],
+[57,"Alloh rizqni kafolatlagan bo‘lsa-da, inson rizq uchun qiynaladi, oxirat darajalari uchun esa harakat qilmaydi","R","64","Tavakkul, rizq","Aksiologik, axloqiy","zuhd"],
+[58,"Dunyo, oxirat, Alloh va do‘zax uchun amalni ularga munosabat o‘lchovida qilish","R","65","Zuhd, xavf, iftiqor","Aksiologik, ontologik","zuhd"],
+[59,"Bandalikning uch asosi: shariatni tutish, taqdirga rozilik, irodani Haq irodasiga topshirish","R","65","Ubudiyat, rizo, taslim","Axloqiy, ontologik","shariat"],
+[60,"Murshid dunyodan oxiratga, gunohdan toatga, illatlardan fazilatlarga chorlovchi kishi ekani","R","65","Murshid, irshod","Axloqiy, antropologik","valiy"],
+[61,"Bir qalbda ikki muhabbat sig‘masligi (Fuzayl Iyoz va farzandi)","R","66","Muhabbat, g‘ayrat","Aksiologik, ontologik","muhabbat"],
+[62,"Allohni unuttirgan suhbatning zarari (Fuzayl va Sufyon Savriy)","R","66–67","Suhbat, uzlat, zikr","Axloqiy","odob"],
+[63,"Fuzaylning uzlat, xilvat va dunyo muhabbatidan yuz o‘girish haqidagi so‘zlari","R","67–68","Uzlat, xilvat, zuhd","Axloqiy, antropologik","zuhd"],
+[64,"Allohdan qo‘rqqandan hamma narsa qo‘rqishi (Abu Turob hikoyasi)","R","68","Xavf, tavakkul","Axloqiy, ontologik","mavt"],
+[65,"Inson makon bilan emas, makon inson bilan aziz; Haq muhabbati qalbni to‘liq egallashi (Yahyo Roziy maktubi)","R","68–69","Muhabbat, ubudiyat","Aksiologik, antropologik","muhabbat"],
+[66,"Marhumning tanini to‘g‘rilash dunyoviy harakatlar tugaganining ibratli ramzi ekani","R","70","Mavtni yod etish, ibrat","Ontologik, axloqiy","mavt"],
+[67,"Iymonning to‘rt xavfi: o‘lim, gunoh, shayton va oxirat","R","70–71","Xavf","Ontologik, antropologik","mavt"],
+[68,"G‘ijduvoniyning haj safari, Oyisha majzubaning karomati va novvoyning murid bo‘lishi","R","71–73","Valiylik, karomat, kashf, murshid","Antropologik, gnoseologik","valiy"],
+[69,"Mazali taom, nafis kiyim va boylarni faqirlardan ustun ko‘rish nafs istaklari bo‘lib, do‘zaxga sabab bo‘lishi","R","73","Nafs, zuhd, faqr","Axloqiy, aksiologik","zuhd"],
+[70,"Ko‘ngil tinchligi dunyoning zarrachasi ham qalbga yo‘l topmasligi bilan bo‘lishi","R","73–74","Qalb, zuhd","Antropologik, axloqiy","zuhd"]
+].map(a=>({no:a[0],t:a[1],au:a[2],pg:a[3],k:a[4].split(", "),ph:a[5]==="Talqin talab"?[]:a[5].split(", ").map(s=>s[0].toUpperCase()+s.slice(1)),th:a[6]}));
+const AU={R:"Orif Revgariy",M:"Mashoyixlar"};
+const PH=["Axloqiy","Antropologik","Ontologik","Gnoseologik","Aksiologik"];
+const PHC={Axloqiy:"var(--peach)",Antropologik:"var(--mint)",Ontologik:"var(--lav)",Gnoseologik:"var(--butter)",Aksiologik:"var(--rose)"};
+const NAMES=["Boyazid Bistomiy","Robia Adaviya","Hasan Basriy","Fuzayl","Sufyon Savriy","Abu Turob","Yahyo Roziy","G‘ijduvoniy"];
+const $=id=>document.getElementById(id);
+const st={th:"",ph:"",au:"",q:""};
+
+/* today */
+const tq=$("tq"),tm=$("tmeta"),tc=$("tcard");
+const showT=(h,lbl)=>{tq.textContent=h.t;tm.textContent=`${h.no}-hikmat · ${AU[h.au]} · ${T[h.th].n}`;$("tlbl").textContent=lbl;tc.style.background=T[h.th].c};
+const d=new Date(),doy=Math.floor((d-new Date(d.getFullYear(),0,0))/864e5);
+showT(H[doy%70],"Bugungi hikmat");
+$("rnd").addEventListener("click",()=>{tc.classList.remove("flip");void tc.offsetWidth;tc.classList.add("flip");setTimeout(()=>showT(H[Math.floor(Math.random()*70)],"Tasodifiy hikmat"),330)});
+
+/* mosaic */
+$("mos").innerHTML=Object.entries(T).map(([k,t])=>`<div class="mrow"><span>${t.n}</span><div class="dots">${H.filter(h=>h.th===k).map((h,i)=>`<i tabindex="0" role="button" aria-label="${h.no}-hikmat" data-n="${h.no}" style="--c:${t.c};animation-delay:${i*40}ms"></i>`).join("")}</div></div>`).join("");
+const tip=(n,el)=>{const h=H[n-1];document.querySelectorAll(".dots i.on").forEach(x=>x.classList.remove("on"));el.classList.add("on");$("ptip").innerHTML=`<b>${h.no}-hikmat (${AU[h.au]}):</b> `;$("ptip").append(h.t)};
+$("mos").addEventListener("click",e=>{const n=e.target.dataset?.n;if(n)tip(+n,e.target)});
+$("mos").addEventListener("keydown",e=>{const n=e.target.dataset?.n;if(n&&(e.key==="Enter"||e.key===" ")){e.preventDefault();tip(+n,e.target)}});
+
+/* day / night */
+const root=document.documentElement;
+const setMode=m=>{root.dataset.theme=m;$("modeT").textContent=m==="dark"?"Tungi":"Kunduzgi";$("mode").setAttribute("aria-pressed",m==="dark")};
+setMode(root.dataset.theme==="dark"?"dark":"light");
+$("mode").addEventListener("click",()=>{const m=root.dataset.theme==="dark"?"light":"dark";setMode(m);try{localStorage.setItem("orif-theme",m)}catch(e){}});
+new MutationObserver(()=>{const m=root.dataset.theme==="dark"?"dark":"light";if($("modeT").textContent!==(m==="dark"?"Tungi":"Kunduzgi"))setMode(m)}).observe(root,{attributes:true,attributeFilter:["data-theme"]});
+
+/* seven pirs */
+const P=[
+{n:"Abduxoliq G‘ijduvoniy",k:"Xojai Jahon",sm:"asoschi",c:"var(--sky)",y:"taxm. 1103 – 1179",o:"G‘ijduvon",u:"Yusuf Hamadoniy",s:"Orif Revgariy va boshqa xalifalar",m:"G‘ijduvon",
+ b:"Buxoroda tafsir o‘qib yurgan chog‘ida tasavvuf yo‘liga kirgan, so‘ng Yusuf Hamadoniyga shogird tushgan. Rivoyatlarga ko‘ra, Xizr alayhissalomdan xufiya (qalbiy) zikr va zikr sonini hisoblash odobini olgan. Uning yo‘li “xojalar yo‘li” — Xojagon tariqati nomini oldi.",
+ l:["Xojagon ta’limotining sakkiz rashhasini shakllantirgan: hush dar dam, nazar bar qadam, safar dar vatan, xilvat dar anjuman hamda o‘zi kiritgan yodkard, bozgasht, nigohdosht, yoddosht","“Vasiyatnoma” (“Risolai odobi tariqat”, “Risolai vasoyo” nomlari bilan ham ma’lum)","“Maqomoti Yusuf Hamadoniy” (“Risolai sohibiya”) va “Maqsad as-solikin”","Ishni shariat va sunnatga tayantirishni barcha qoidalarning boshi deb bilgan"],
+ q:"Xilvat dar anjuman",qs:"“Xalq ichida, qalb Haq bilan” — tariqatning asosiy rashhalaridan biri",
+ i:'<path d="M14 48V20h18c3 0 5 2 5 5v23c0-3-2-5-5-5H14zM60 48V20H42c-3 0-5 2-5 5v23c0-3 2-5 5-5h18z" fill="var(--card)" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"/><path d="M20 28h10M20 34h10M44 28h10M44 34h10" stroke="var(--acc)" stroke-width="2" stroke-linecap="round"/>'},
+{n:"Orif Revgariy",k:"Mohitobon",sm:"Mohitobon",c:"var(--rose)",y:"taxm. 1165 – 1259 (yoki 1219)",o:"Revgar (Shofirkon)",u:"Abduxoliq G‘ijduvoniy",s:"Mahmud Anjir Fag‘naviy",m:"Shofirkon",
+ b:"G‘ijduvoniyning to‘rt xalifasidan biri. Yuzi nurli bo‘lgani uchun “Mohitobon” deb atalgan, bog‘bonlik bilan kun ko‘rgan. Mo‘g‘ul bosqini yillarida Xojagon jamoasini boshqarib, ta’limotni saqlab qolgan.",
+ l:["“Orifnoma” — shogirdlarga murojaat va nasihat tarzidagi tasavvufiy risola","Tavbani solik yo‘lining boshi va “Islomning tug‘ilishi” deb ulug‘lagan","Hol va maqom, orif va olim farqi, tajarrud haqidagi nazariy qarashlar","Asarda G‘ijduvoniy hayotiga oid rivoyatlarni saqlab qolgan"],
+ q:"Orif Haqqa Haq vositasida, olim dalil vositasida qaraydi",qs:"“Orifnoma”dagi hikmat mazmuni",
+ i:'<circle cx="37" cy="34" r="20" fill="var(--moon)" stroke="var(--ink)" stroke-width="2"/><circle cx="31" cy="29" r="4" fill="var(--butter)"/><circle cx="43" cy="40" r="3" fill="var(--butter)"/>'},
+{n:"Mahmud Anjir Fag‘naviy",k:"Anjir Fag‘naviy",sm:"uchinchi pir",c:"var(--mint)",y:"vaf. 1286 (yoki 1317)",o:"Anjirfag‘na (Vobkent)",u:"Orif Revgariy",s:"Ali Romitaniy",m:"Anjirbog‘ (Vobkent)",
+ b:"Vobkent yaqinidagi Anjirfag‘na qishlog‘ida tug‘ilgan, yoshligida duradgorlik va qurilish ishlari bilan shug‘ullangan. Revgariydan tariqat va shariatni o‘rganib, uning eng yaqin shogirdi va vorisi bo‘lgan. Laqabi qishin yangi anjir topgani haqidagi rivoyat bilan bog‘lanadi.",
+ l:["Ustozining ruxsati bilan jahriya (ovoz chiqarib aytiladigan) zikrni joriy qilgan","Buxoro olimi Hofiziddin Kabirga jahriya zikrdan maqsad uyqudagilarni uyg‘otish, g‘ofillarni Haqqa chorlash ekanini tushuntirgan","Xufiya va jahriya zikrni zamon va murid holatiga qarab qo‘llash an’anasini boshlagan","O‘rniga Ali Romitaniyni tayinlab, barcha muridlarini unga topshirgan"],
+ q:"Zikr — g‘ofil qalbni uyg‘otuvchi nido",qs:"jahriya zikr haqidagi qarashi mazmuni",
+ i:'<path d="M37 18c10 0 18 9 18 19 0 11-8 19-18 19S19 48 19 37c0-10 8-19 18-19z" fill="#c9a7e0" stroke="var(--ink)" stroke-width="2"/><path d="M37 18c-1-4 1-7 5-8" stroke="var(--ink)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M42 12c4-2 8 0 9 3-4 1-7 0-9-3z" fill="var(--tree)" stroke="var(--ink)" stroke-width="1.5"/>'},
+{n:"Ali Romitaniy",k:"Xojai Azizon",sm:"Azizon",c:"var(--butter)",y:"taxm. 1194 – 1315/1321",o:"Romitan",u:"Mahmud Anjir Fag‘naviy",s:"Muhammad Boboyi Samosiy va boshqa 3 xalifa",m:"Xorazm (manbalarga ko‘ra)",
+ b:"Romitan atrofida tug‘ilgan, umr bo‘yi to‘quvchilik bilan kun ko‘rgani uchun “Xojai Nassoj” deb ham atalgan. Donoligi uchun xalq uni “Azizon” — muhtaram shayx deb ulug‘lagan. Fag‘naviy vafotidan oldin uni jamoaga boshliq qilib tayinlagan; manbalarda juda uzoq umr ko‘rgani aytiladi.",
+ l:["“Risolai Azizon” — tasavvuf yo‘lining asosiy qoidalari va Xojagon odobi bayoni","Undan 16 rashha, hikmatli so‘zlar va ruboiylar saqlanib qolgan","Bahouddin Naqshband o‘zini “Hazrati Azizonning farzandlarimiz” deb, uning vorisi deb bilgan","Muridga ikki holatda — so‘zlaganda va taom yeganda — o‘zini kuzatishni o‘rgatgan"],
+ q:"Iymon nima? — Uzmoq va ulamoq",qs:"ya’ni dunyodan uzilib, Haqqa bog‘lanish",
+ i:'<rect x="20" y="20" width="34" height="34" rx="4" fill="var(--card)" stroke="var(--ink)" stroke-width="2"/><path d="M26 20v34M32 20v34M38 20v34M44 20v34M50 20v34" stroke="var(--line)" stroke-width="2"/><path d="M20 30h34M20 38h34M20 46h34" stroke="var(--acc)" stroke-width="2.4"/>'},
+{n:"Muhammad Boboyi Samosiy",k:"Boboyi Samosiy",sm:"beshinchi pir",c:"var(--peach)",y:"XIII asr oxiri – 1354",o:"Samos (Romitan)",u:"Ali Romitaniy",s:"Sayyid Amir Kulol",m:"Samos (Romitan)",
+ b:"Romitan yaqinidagi Samos qishlog‘idan. Ali Romitaniydan ta’lim olib, undan keyin Xojagon jamoasiga rahbarlik qilgan. Qasri Hinduvon yonidan o‘tganda u yerdan buyuk zot chiqishini bashorat qilgani rivoyat qilinadi.",
+ l:["Bahouddin tug‘ilganining uchinchi kuni bobosi olib kelganida, uni ma’naviy farzandlikka qabul qilgan","Bahouddinning tarbiyasini xalifasi Amir Kulolga topshirib, Naqshbandiya yo‘lining poydevorini qo‘ygan","Bahouddinni “mushkilkushod” — qiyinchiliklarni yechuvchi deb atagan","Silsiladagi tarbiyaviy uzviylik — ustozdan shogirdga omonat topshirish an’anasini mustahkamlagan"],
+ q:"Bu tuproqdan bir er hidi keladi",qs:"Qasri Hinduvon haqidagi bashorat rivoyati mazmuni",
+ i:'<circle cx="37" cy="34" r="9" fill="var(--rose)" stroke="var(--ink)" stroke-width="2"/><path d="M37 25c-6-8-16-4-14 4 2 6 8 7 14 5M37 25c6-8 16-4 14 4-2 6-8 7-14 5" fill="var(--rose)" stroke="var(--ink)" stroke-width="2"/><path d="M37 43v14M37 50c-5-1-8-4-8-8M37 52c5-1 8-4 8-8" stroke="var(--tree)" stroke-width="2.4" fill="none" stroke-linecap="round"/>'},
+{n:"Sayyid Amir Kulol",k:"Amir Kulol",sm:"oltinchi pir",c:"var(--lav)",y:"1277/1288 – 1370",o:"Suxor (Kogon)",u:"Muhammad Boboyi Samosiy",s:"Bahouddin Naqshband",m:"Suxor (Kogon)",
+ b:"Buxoro yaqinidagi Suxor qishlog‘ida sayyidlar oilasida tug‘ilgan; “kulol” laqabi kulolchilik kasbidan. Yoshligida kurash tushgan, 15 yoshida kurash maydonida Samosiy bilan uchrashib, unga murid bo‘lgan. Samosiyning to‘rtinchi xalifasi bo‘lgan.",
+ l:["Ustozi topshirig‘i bilan Bahouddin Naqshbandni tarbiyalagan","Yuzlab shogird yetishtirgan: Bahouddin Naqshband, Mavlono Orif Deggaroniy va boshqalar","Ilm bilan amalning birligini ta’kidlagan","Hanafiy olim va murshid sifatida Xojagon ta’limotini Naqshbandiyaga ulagan"],
+ q:"Amal ilmga, ilm esa amalga tayanishi kerak",qs:"Amir Kulolga nisbat beriladigan so‘z mazmuni",
+ i:'<path d="M26 24h22l-3 6c7 4 10 10 10 16 0 7-8 11-18 11s-18-4-18-11c0-6 3-12 10-16z" fill="#e8b99a" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"/><path d="M22 44c8 3 22 3 30 0" stroke="var(--card)" stroke-width="2.4" fill="none"/>'},
+{n:"Bahouddin Naqshband",k:"Shohi Naqshband",sm:"tariqat cho‘qqisi",c:"var(--mint)",y:"1318 – 1389",o:"Qasri Hinduvon (Qasri Orifon)",u:"Boboyi Samosiy, Amir Kulol; uvaysiy tarzda G‘ijduvoniy",s:"Alouddin Attor, Muhammad Porso",m:"Qasri Orifon (Buxoro)",
+ b:"Buxorodan bir farsax narida, Qasri Hinduvon qishlog‘ida tug‘ilgan; keyin uning sharafiga qishloq Qasri Orifon deb atalgan. Samosiy uni ma’naviy farzand qilib olgan, Amir Kulol tarbiyalagan. Ikki marta haj qilgan. Shogirdlariga hayotini yozib qoldirishni man etgani uchun tarjimai holi kam ma’lum.",
+ l:["Xojagon ta’limotini Naqshbandiya tariqati sifatida yangi bosqichga ko‘targan — dunyodagi eng keng tarqalgan tariqatlardan biri","Sakkiz rashhaga uch tamoyil qo‘shgan: vuqufi zamoniy, vuqufi adadiy, vuqufi qalbiy","G‘ijduvoniy yo‘lidagi xufiya zikrni qayta tiklagan","Suhbat va o‘gitlari shogirdi Muhammad Porsoning “Risolai qudsiya”sida jamlangan"],
+ q:"Dil ba yoru dast ba kor",qs:"“Ko‘ngil Allohda, qo‘l mehnatda” — Naqshbandiyaning shiori",
+ i:'<path d="M37 56C22 46 16 38 16 30c0-6 5-11 11-11 4 0 8 2 10 6 2-4 6-6 10-6 6 0 11 5 11 11 0 8-6 16-21 26z" fill="var(--rose)" stroke="var(--ink)" stroke-width="2"/><g class="spin"><path d="M37 28l3 6 6 1-4 4 1 6-6-3-6 3 1-6-4-4 6-1z" fill="var(--butter)" stroke="var(--ink)" stroke-width="1.4"/></g>'}
+];
+let cur=1;
+const chain=$("chain"),pan=$("ppan");
+chain.innerHTML=P.map((p,i)=>`<button class="pir" type="button" role="tab" id="pir${i}" aria-controls="ppan" data-i="${i}" style="--c:${p.c}"><span class="k">${i+1}</span><svg viewBox="0 0 74 74" aria-hidden="true">${p.i}</svg>${p.n}<small>${p.sm}</small></button>`).join("");
+const showP=(i,focus)=>{cur=(i+7)%7;const p=P[cur];
+  chain.querySelectorAll(".pir").forEach((b,j)=>{b.setAttribute("aria-selected",j===cur);b.tabIndex=j===cur?0:-1});
+  pan.style.setProperty("--c",p.c);pan.setAttribute("aria-labelledby","pir"+cur);
+  pan.innerHTML=`<div><div class="art"><svg viewBox="0 0 74 74" aria-hidden="true">${p.i}</svg></div><h3>${p.n}</h3><div class="lq">${p.k} · ${cur+1}-pir</div><dl><dt>Yashagan yillari</dt><dd>${p.y}</dd><dt>Tug‘ilgan joyi</dt><dd>${p.o}</dd><dt>Ustozi</dt><dd>${p.u}</dd><dt>Shogirdi, vorisi</dt><dd>${p.s}</dd><dt>Maqbarasi</dt><dd>${p.m}</dd></dl><div class="pnav"><button class="btn ghost" type="button" data-d="-1">← Oldingi</button><button class="btn ghost" type="button" data-d="1">Keyingi →</button></div></div><div><h4>Qisqacha tarjimai holi</h4><p>${p.b}</p><h4>Ilmiy va ma’naviy merosi</h4><ul>${p.l.map(x=>`<li>${x}</li>`).join("")}</ul><div class="say">${p.q}<small>${p.qs}</small></div></div>`;
+  pan.classList.remove("in");void pan.offsetWidth;pan.classList.add("in");
+  if(focus)chain.querySelector(`[data-i="${cur}"]`).focus()};
+chain.addEventListener("click",e=>{const b=e.target.closest(".pir");if(b)showP(+b.dataset.i)});
+chain.addEventListener("keydown",e=>{if(e.key==="ArrowRight")showP(cur+1,1);if(e.key==="ArrowLeft")showP(cur-1,1)});
+pan.addEventListener("click",e=>{const d=e.target.closest("[data-d]");if(d)showP(cur+ +d.dataset.d)});
+showP(1);
+
+/* themes */
+$("tgrid").innerHTML=Object.entries(T).map(([k,t])=>`<button class="tm" type="button" data-k="${k}" style="--c:${t.c}"><svg viewBox="0 0 56 56" aria-hidden="true">${t.i}</svg><span class="n">${H.filter(h=>h.th===k).length} ta hikmat</span><b>${t.n}</b><span class="d">${t.d}</span></button>`).join("");
+$("tgrid").addEventListener("click",e=>{const b=e.target.closest(".tm");if(!b)return;st.th=b.dataset.k;render();$("hikmatlar").scrollIntoView()});
+
+/* philosophy bars */
+const pc=PH.map(p=>[p,H.filter(h=>h.ph.includes(p)).length]);const mx=Math.max(...pc.map(x=>x[1]));
+$("frows").innerHTML=pc.sort((a,b)=>b[1]-a[1]).map(([p,c])=>`<button class="row" type="button" data-p="${p}" style="--c:${PHC[p]}"><b>${p}</b><span class="bar"><i style="--w:${c/mx*100}%"></i></span><em>${c}</em></button>`).join("");
+$("fsum").textContent=`Har bir hikmat bir yoki ikki falsafiy yo‘nalishga kiritilgan. Eng ko‘p uchraydigani — axloqiy (${pc.find(x=>x[0]==="Axloqiy")[1]} ta). 55-hikmat “talqin talab” deb belgilangan va tasnifga kirmagan. Qatorni bosing, shu yo‘nalishdagi hikmatlar ochiladi.`;
+$("frows").addEventListener("click",e=>{const r=e.target.closest(".row");if(!r)return;st.ph=r.dataset.p;$("ph").value=st.ph;render();$("hikmatlar").scrollIntoView()});
+
+/* explorer */
+const chips=$("chips");
+const drawChips=()=>{chips.innerHTML=[["","Barcha bo‘limlar","var(--lav)"],...Object.entries(T).map(([k,t])=>[k,t.n,t.c])].map(([k,n,c])=>`<button class="chip" type="button" data-k="${k}" style="--c:${c}" aria-pressed="${st.th===k}">${n} <span style="opacity:.6">${k?H.filter(h=>h.th===k).length:70}</span></button>`).join("")};
+chips.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;st.th=b.dataset.k;render()});
+$("names").insertAdjacentHTML("beforeend",NAMES.map(n=>`<button type="button" data-n="${n}">${n}</button>`).join(""));
+$("names").addEventListener("click",e=>{const n=e.target.dataset?.n;if(!n)return;st.q=n;$("q").value=n;render()});
+const norm=s=>s.toLowerCase().replace(/[‘’ʻʼ'`]/g,"");
+$("q").addEventListener("input",e=>{st.q=e.target.value;render()});
+$("ph").addEventListener("change",e=>{st.ph=e.target.value;render()});
+$("au").addEventListener("change",e=>{st.au=e.target.value;render()});
+$("reset").addEventListener("click",()=>{st.th=st.ph=st.au=st.q="";$("q").value="";$("ph").value="";$("au").value="";render()});
+const render=()=>{
+  drawChips();
+  const q=norm(st.q.trim());
+  const L=H.filter(h=>(!st.th||h.th===st.th)&&(!st.ph||h.ph.includes(st.ph))&&(!st.au||h.au===st.au)&&(!q||norm(h.t+" "+h.k.join(" ")+" "+T[h.th].n).includes(q)));
+  $("count").textContent=L.length===70?"70 ta hikmatning barchasi ko‘rsatilmoqda":`${L.length} ta hikmat topildi`;
+  $("grid").innerHTML=L.length?L.map((h,i)=>`<article class="hk" style="--c:${T[h.th].c};animation-delay:${Math.min(i,14)*35}ms"><div class="top"><span class="no">${h.no}</span><span class="th">${T[h.th].n}</span></div><p>${h.t}</p><div class="tags">${h.k.map(k=>`<span>${k}</span>`).join("")}</div><div class="meta"><b>${AU[h.au]}</b> · ${h.ph.length?h.ph.join(", "):"talqin talab"}</div></article>`).join(""):`<div class="empty">Bu saralash bo‘yicha hikmat topilmadi. “Tozalash”ni bosib qayta urinib ko‘ring.</div>`;
+};
+render();
+
+/* glossary */
+const G=[
+["Tajarrud","Dunyoviy bog‘liqliklardan ichki va tashqi jihatdan xalos bo‘lib, qalbni faqat Haqqa qaratish."],
+["Nafs","Insondagi xohish va mayllar manbai; tasavvufda tarbiya qilinib, poklanishi lozim bo‘lgan quyi “men”."],
+["Fano","Bandaning o‘z “men”idan va nafsoniy sifatlaridan kechib, Haq zikri va irodasida yo‘qolishi."],
+["Qurb","Allohga ma’naviy yaqinlik maqomi."],
+["Uns","Haq bilan ulfatlik: qalbning Unga oshno bo‘lib orom topishi."],
+["Zuhd","Dunyo matohiga ko‘ngil bog‘lamaslik, undan yuz o‘girish."],
+["Riyozat","Nafsni tarbiyalash uchun qilinadigan mashqlar: kam yeyish, kam uxlash, kam gapirish."],
+["Zikr","Allohni til va qalb bilan yod etish; Xojagon yo‘lida qalbiy (xufiya) zikr alohida o‘rin tutadi."],
+["Tavakkul","Sababni qilib, natijani Allohga topshirish va Unga to‘la suyanish."],
+["Faqr","O‘zini har lahza Allohga muhtoj bilish; moddiy kambag‘allikni ham anglatadi."],
+["Ma’rifat","Allohni dalil bilan emas, qalb bilan tanish va anglash."],
+["Hol va maqom","Hol qalbga ilohiy in’om sifatida keladigan o‘tkinchi holat; maqom sa’y-harakat bilan erishiladigan barqaror bosqich."],
+["Kashf","G‘ayb pardalarining qalbga ochilishi."],
+["Mushohada","Qalb ko‘zi bilan Haq tajallilarini kuzatish."],
+["Tavba","Gunohdan qaytish va unga qaytmaslikka azm qilish; solik yo‘lining birinchi maqomi."],
+["Rizo","Ilohiy taqdirga qalban rozi bo‘lish, norozilik bildirmaslik."],
+["Uzlat va xilvat","Uzlat odamlardan chekinish; xilvat yolg‘izlikda ibodat va zikr bilan band bo‘lish."],
+["Ubudiyat","Bandalik: Allohga to‘liq qullik va itoat holati."],
+["Karomat","Valiy qo‘lida o‘z ixtiyorisiz zohir bo‘ladigan g‘ayrioddiy hodisa."],
+["Murshid","Soliklarni tariqat yo‘lida yo‘naltiruvchi komil ustoz."],
+["Shathiyot","Vajd holatida aytilgan, zohiran g‘alati ko‘rinadigan ramziy so‘zlar."],
+["Tavozu va kibr","Tavozu kamtarlik; kibr va ujb o‘zini boshqalardan ustun ko‘rish."]
+];
+$("gl").innerHTML=G.map(([a,b])=>`<details><summary>${a}</summary><p>${b}</p></details>`).join("");
+}
+</script>
+</body>
+</html>
